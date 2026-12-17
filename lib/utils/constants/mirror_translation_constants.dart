@@ -1,0 +1,40 @@
+class MirrorTranslationConstants {
+  MirrorTranslationConstants._();
+
+  static const String mirrorTitle = 'mirrorTitle';
+  static const String mirrorSubtitle = 'mirrorSubtitle';
+  static const String startSession = 'mirrorStartSession';
+  static const String stopSession = 'mirrorStopSession';
+  static const String resetSession = 'mirrorResetSession';
+  static const String demoReplay = 'mirrorDemoReplay';
+  static const String voicePitch = 'mirrorVoicePitch';
+  static const String vsMedian = 'mirrorVsMedian';
+  static const String clipMedian = 'mirrorClipMedian';
+  static const String audioLevel = 'mirrorAudioLevel';
+  static const String faceTracking = 'mirrorFaceTracking';
+  static const String reference720p = 'mirrorReference720p';
+  static const String eyeTilt = 'mirrorEyeTilt';
+  static const String mouthMotion = 'mirrorMouthMotion';
+  static const String motionIncludesHeadTurns = 'mirrorMotionIncludesHeadTurns';
+  static const String repetition = 'mirrorRepetition';
+  static const String liveCaptions = 'mirrorLiveCaptions';
+  static const String noRepetitionsYet = 'mirrorNoRepetitionsYet';
+  static const String speechAudio = 'mirrorSpeechAudio';
+  static const String quietIntervals = 'mirrorQuietIntervals';
+  static const String belowThreshold = 'mirrorBelowThreshold';
+  static const String observation = 'mirrorObservation';
+  static const String freezeFrame = 'mirrorFreezeFrame';
+  static const String closeUp = 'mirrorCloseUp';
+  static const String cameraOn = 'mirrorCameraOn';
+  static const String cameraOff = 'mirrorCameraOff';
+  static const String captionsOn = 'mirrorCaptionsOn';
+  static const String captionsOff = 'mirrorCaptionsOff';
+  static const String awaitingVoice = 'mirrorAwaitingVoice';
+  static const String awaitingObservations = 'mirrorAwaitingObservations';
+  static const String honestTelemetryNote = 'mirrorHonestTelemetryNote';
+  static const String cameraUnavailable = 'mirrorCameraUnavailable';
+  static const String audioOnlyMode = 'mirrorAudioOnlyMode';
+  static const String resumeLive = 'mirrorResumeLive';
+  static const String eyesRegion = 'mirrorEyesRegion';
+  static const String mouthRegion = 'mirrorMouthRegion';
+}
